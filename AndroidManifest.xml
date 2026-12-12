@@ -219,7 +219,6 @@
             android:label="@string/status_bar_title"
             android:targetActivity="PartsActivity">
             <intent-filter>
-                <action android:name="com.android.settings.action.IA_SETTINGS" />
                 <action android:name="org.lineageos.lineageparts.STATUS_BAR_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
